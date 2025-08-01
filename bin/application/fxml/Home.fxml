@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ButtonBar?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="360.0" styleClass="bg" stylesheets="@../css/HomeStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.SceneController">
+   <children>
+      <ImageView fitHeight="49.0" fitWidth="49.0" layoutX="25.0" layoutY="164.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/tick.png" />
+         </image>
+      </ImageView>
+      <Label graphicTextGap="0.0" layoutX="25.0" layoutY="242.0" styleClass="letter-spacing" stylesheets="@../css/HomeStyle.css" text="KaashPay" textFill="WHITE">
+         <font>
+            <Font name="Calibri Bold" size="46.0" />
+         </font>
+      </Label>
+      <ButtonBar layoutY="418.0" prefHeight="75.0" prefWidth="334.0">
+        <buttons>
+          <Button fx:id="btnSignup" mnemonicParsing="false" onAction="#switchtosignup" prefHeight="45.0" prefWidth="307.0" styleClass="button1-color" stylesheets="@../css/HomeStyle.css" text="Create Account " textFill="#fcfcfc">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+        </buttons>
+      </ButtonBar>
+      <ButtonBar layoutX="8.0" layoutY="513.0" prefHeight="45.0" prefWidth="325.0">
+        <buttons>
+          <Button fx:id="btnLogin" mnemonicParsing="false" onAction="#switchtologin" prefHeight="41.0" prefWidth="308.0" styleClass="button2-color" stylesheets="@../css/HomeStyle.css" text="I have an Account" textFill="#f8f7f7">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+        </buttons>
+      </ButtonBar>
+      <Label layoutX="25.0" layoutY="308.0" prefWidth="271.0" text="Just a Tap Away with KaashPay." textFill="WHITE">
+         <font>
+            <Font name="Calibri Bold Italic" size="20.0" />
+         </font>
+      </Label>
+   </children>
+   <opaqueInsets>
+      <Insets />
+   </opaqueInsets>
+</AnchorPane>

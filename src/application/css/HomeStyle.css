@@ -1,0 +1,57 @@
+/* Background Image */
+.bg {
+    -fx-background-image: url("../images/bg.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+}
+
+/* Button 1 Color */
+.button1-color {
+    -fx-background-color: #03144C;
+    -fx-text-fill: #fcfcfc; /* White text color */
+    -fx-background-insets: 0, 1; /* Optional: Add an inset border effect */
+    -fx-border-color: transparent; /* Optional: Make border transparent */
+}
+
+/* Button 2 Color with Gradient and Blur Effect */
+.button2-color {
+    -fx-background-color: #2d335e;
+    -fx-background-radius: 5px; /* Optional: Rounded corners */
+    -fx-background-insets: 0, 1;
+    -fx-text-fill: #f8f7f7; /* Lighter text color */
+    /* Applying a gradient background */
+    -fx-background-image: linear-gradient(to top, rgba(3, 20, 76, 0.6), rgba(3, 20, 76, 1));
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 5); /* Optional: Add shadow effect */
+}
+
+/* Hover Effect for Buttons */
+.button1-color:hover, .button2-color:hover {
+    -fx-background-color: #e8e8e8; /* Hover background color */
+    -fx-text-fill: #000000; /* Dark text color on hover */
+    -fx-cursor: hand; /* Pointer cursor on hover */
+}
+
+/* Input fields with underline */
+.text-field {
+    -fx-background-color: transparent; /* Make background transparent */
+    -fx-border-color: transparent transparent #000000 transparent; /* Only bottom border */
+    -fx-border-width: 0 0 2px 0; /* Set bottom border width */
+    -fx-padding: 5 0 5 0; /* Adjust padding for spacing */
+    -fx-font-size: 14px; /* Adjust font size */
+    -fx-text-fill: #000000; /* Set text color */
+    -fx-alignment: center; /* Center align text */
+}
+
+/* Placeholder styling (pseudo-class) */
+.text-field:prompt-text-visible {
+    -fx-text-fill: #A9A9A9; /* Dark grey placeholder */
+    -fx-font-size: 14px; /* Match font size for consistency */
+    -fx-alignment: center; /* Center align placeholder */
+}
+
+/* Input field focus effect */
+.text-field:focused {
+    -fx-border-color: transparent transparent #03144C transparent; /* Change underline color to dark blue on focus */
+    -fx-border-width: 0 0 3px 0; /* Thicker underline on focus */
+}

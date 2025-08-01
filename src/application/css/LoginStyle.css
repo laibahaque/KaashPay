@@ -1,0 +1,42 @@
+.box {
+    -fx-border-radius: 25px 25px 0 0; /* Top-left and top-right corners rounded */
+    -fx-background-radius: 25px 25px 0 0; /* Apply to the background */
+    -fx-background-color: #FFFFFF; /* Background color (white) */
+}
+
+.top-label {
+    -fx-text-fill: #FFFFFF; /* Set text color to white */
+}
+
+.log-back {
+    -fx-background-color: transparent; /* Set background color to none */
+}
+
+.btn-in {
+    -fx-background-color: #03144C; /* Set background color */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 5); /* Add shadow effect */
+    -fx-text-fill: #FFFFFF; /* Text color */
+    -fx-background-radius: 5px; /* Rounded corners */
+    -fx-padding: 10px; /* Adjust padding for spacing */
+}
+
+/* Hover effect for login button */
+.btn-in:hover {
+    -fx-background-color: #848484; /* Hover background color */
+    
+    -fx-cursor: hand; /* Pointer cursor on hover */
+}
+
+/* Default styling for back button */
+#backbtn {
+    -fx-background-color: #03144C; /* Default background color */
+    -fx-text-fill: #FFFFFF; /* Default text color */
+    -fx-background-radius: 5px; /* Rounded corners */
+    -fx-padding: 10px; /* Adjust padding for spacing */
+}
+
+/* Hover effect for back button */
+#backBtm:hover {
+    -fx-fill: GREY; /* Red text on hover */
+    -fx-cursor: hand; /* Change cursor to pointer on hover */
+}

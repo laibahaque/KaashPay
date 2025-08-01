@@ -1,0 +1,38 @@
+/* Input fields with underline */
+.text-field {
+    -fx-background-color: transparent; /* Make background transparent */
+    -fx-border-color: transparent transparent #000000 transparent; /* Only bottom border */
+    -fx-border-width: 0 0 2px 0; /* Set bottom border width */
+    -fx-padding: 5 0 5 0; /* Adjust padding for spacing */
+    -fx-font-size: 14px; /* Adjust font size */
+    -fx-text-fill: #000000; /* Set text color */
+    -fx-alignment: center; /* Center align text */
+}
+
+
+/* "SEND" button with hover effect */
+.btn-in {
+    -fx-background-color: #03144C; /* Button background color */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 5); /* Add shadow effect */
+    -fx-text-fill: #FFFFFF; /* Text color */
+    -fx-background-radius: 5px; /* Rounded corners */
+    -fx-padding: 10px; /* Padding for better spacing */
+    -fx-font-size: 16px; /* Font size */
+    -fx-font-weight: bold; /* Bold text */
+}
+
+/* Hover effect for "SEND" button */
+.btn-in:hover {
+    -fx-background-color: #FF0000; /* Red background on hover */
+    -fx-text-fill: #FFFFFF; /* White text on hover */
+    -fx-cursor: hand; /* Change cursor to pointer on hover */
+}
+
+/* Back button hover effect */
+#backBtm:hover {
+    -fx-fill: GREY; /* Red text on hover */
+    -fx-cursor: hand; /* Change cursor to pointer on hover */
+}
+
+/* Equal spacing between text and input fields */
+

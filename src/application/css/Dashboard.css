@@ -1,0 +1,24 @@
+/* Removed unused styles and added hover effect for logout button */
+
+.box {
+    -fx-border-radius: 25px 25px 0 0; /* Rounded top corners */
+    -fx-background-radius: 25px 25px 0 0; /* Apply to background */
+    -fx-background-color: #FFFFFF; /* Background color */
+}
+
+.blnce {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 24px;
+}
+
+/* Added hover effect for logout button */
+.button {
+    -fx-background-color: red; /* Initial background color */
+    -fx-text-fill: white; /* Text color */
+}
+
+.button:hover {
+    -fx-translate-y: -3px; /* Slight upward slide on hover */
+    -fx-background-color: darkred; /* Darker shade for hover */
+    -fx-cursor: hand; /* Show pointer cursor */
+}
