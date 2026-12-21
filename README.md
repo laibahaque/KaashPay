@@ -75,16 +75,3 @@ The dashboard displays the signed-in user's balance and up to four recent sent o
 
 The transfer screen validates the recipient account and amount, updates account balances, and records the transaction with the purpose and recipient details.
 
-## Important Files
-
-- `src/application/Main.java` — JavaFX application entry point.
-- `src/application/fxml/` — FXML definitions for the home, login, signup, dashboard, and transfer screens.
-- `src/application/*Controller.java` — screen behavior and application operations.
-- `src/application/Models/` — user, account-data, and transaction models.
-- `src/application/UserSession.java` — stores the active account session.
-- `src/module-info.java` — Java module dependencies.
-- `build.fxbuild` — Eclipse JavaFX build metadata.
-
-## Screenshots
-
-No standalone screenshots are included. The repository contains interface image assets and FXML layouts but not a screenshot collection.
